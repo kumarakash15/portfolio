@@ -152,27 +152,20 @@ const skills = [
   // Cloud & DevOps
   {
     id: 21,
-    name: "AWS",
-    icon: "fa-brands fa-aws",
-    level: "Beginner",
-    experience: "6+ Months",
-  },
-  {
-    id: 22,
     name: "CI/CD",
     icon: "fa-solid fa-arrows-rotate",
     level: "Beginner",
     experience: "6+ Months",
   },
   {
-    id: 23,
+    id: 22,
     name: "Vercel",
     icon: "fa-solid fa-caret-up",
     level: "Intermediate",
     experience: "1+ Year",
   },
   {
-    id: 24,
+    id: 23,
     name: "Render",
     icon: "fa-solid fa-cloud",
     level: "Intermediate",
@@ -181,21 +174,21 @@ const skills = [
 
   // Testing
   {
-    id: 25,
+    id: 24,
     name: "Manual Testing",
     icon: "fa-solid fa-vial",
     level: "Intermediate",
     experience: "1+ Year",
   },
   {
-    id: 26,
+    id: 25,
     name: "Automation Testing",
     icon: "fa-solid fa-robot",
     level: "Intermediate",
     experience: "1+ Year",
   },
   {
-    id: 27,
+    id: 26,
     name: "Selenium WebDriver",
     icon: "fa-solid fa-flask",
     level: "Intermediate",

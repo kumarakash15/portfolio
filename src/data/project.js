@@ -1,7 +1,9 @@
 import scan2exit from '../assets/projectimg/scan2exit.png'
 import scan2know from '../assets/projectimg/scan2know.png'
+import TradeX from '../assets/projectimg/TradeX.png'
 import akstore from '../assets/projectimg/akstore.png'
 import nexthub from '../assets/projectimg/nexthub.png'
+
 export const projects = [
   {
     id: 1,
@@ -41,9 +43,27 @@ export const projects = [
     demoUrl: "https://scan2know-neon.vercel.app/",
     githubUrl: "https://github.com/eatmhostel/Scan2know"
   },
+   {
+    id: 3,
+    title: "Trade-X (A Trading Platform)",
+    description:
+      "Developed **Trade-X, a full-stack stock trading platform** that allows users to manage their investments, monitor stock holdings, and execute buy and sell transactions through an interactive dashboard. Built the frontend using React.js and Material UI, and developed the backend using Node.js, Express.js, and MongoDB. Implemented secure user authentication using Passport.js and session-based authentication, along with portfolio management, watchlists, fund management, and real-time portfolio tracking. Designed a responsive and user-friendly interface to provide a seamless trading experience.",
+    image: TradeX,
+    category: "Web Application",
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Material UI",
+      "Passport.js",
+    ],
+    demoUrl: "https://trade-x-roan-eight.vercel.app/",
+    githubUrl: "https://github.com/kumarakash15/TradeX"
+  },
 
   {
-    id: 3,
+    id: 4,
     title: "AKStore – Full Stack E-commerce Website",
     description:
       "Developed a full-stack e-commerce website inspired by Myntra using Node.js, Express.js, MongoDB, Mongoose, and EJS. Implemented user authentication, authorization, session management, secure routing, and CRUD operations for product management. Built cart and order management with dynamic pricing logic and created a seller dashboard for managing products, prices, and discounts. Followed MVC architecture with modular code and error handling.",
@@ -63,7 +83,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "NextHub – Airbnb Clone",
     description:
       "Developed a full-stack Airbnb clone using Node.js, Express.js, MongoDB, and EJS. Implemented MVC architecture and RESTful APIs for scalable backend development. Built dynamic property listing, booking, and user interaction features. Integrated MongoDB for efficient data storage and retrieval and designed a responsive UI using EJS templating for a seamless user experience.",
